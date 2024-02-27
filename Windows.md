@@ -1,6 +1,7 @@
-# Installation
+# CMake Installation
+
+## Zlib
+1. https://github.com/zlib-ng/zlib-ng/
 
 ## JPEG
-1. Download https://www.ijg.org/files/jpegsr9e.zip
-2. Put `.h` files under `c:/include`
-3. Use `cmake -DJPEG_INCLUDE_DIR=c:/include`
+1. https://github.com/csparker247/jpeg-cmake
